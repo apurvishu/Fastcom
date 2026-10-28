@@ -153,7 +153,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## 📧 Support
 
-For support, email apurvishu96@gmail.com or open an issue in this repository.
+For support, email apurvishu11@gmail.com or open an issue in this repository.
 
 ---
 
